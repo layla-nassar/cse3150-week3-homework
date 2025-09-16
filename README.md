@@ -1,5 +1,19 @@
-# cse3150-week3-homework
-CSE3150: Homework 3 – Arrays, Pointers, Const, and Exceptions
+
+# CSE3150 Homework 3 – Arrays, Pointers, Const, and Exceptions
+
+This program manages a simple list of students and their GPAs.
+
+### Key Features
+- **Pointers & Arrays**: Student names are stored as C-style strings (`char*`) and GPAs in a parallel `double` array.  
+- **Const Correctness**: Functions like `printStudent` and `averageGPA` use `const` parameters.  
+- **References**: The variable `size` is passed by reference in `addStudent` so the main array size updates correctly.  
+- **Type Casting**: Used `static_cast<int>` to round the GPA average before printing.  
+- **Exceptions**: Throws `"List full"` if capacity is exceeded, and `"No students"` when trying to compute the average GPA with none.  
+- **Control Flow**: Implemented a `do-while` loop with `if/else` and braces for menu choices.  
+
+### Testing
+All provided tests in `test_homework.py` passed ✅  
+The program also runs interactively and handles any user inputs dynamically.
 
 Instructions: 
 CSE3150: Homework 3 – Arrays, Pointers, Const, and Exceptions
@@ -40,3 +54,6 @@ Deliverables
 • solution.cpp: complete solution.
 • README.md: short explanation of how you used pointers, const, references, casting, exceptions, and control flow.
 • Push to your GitHub under cse3150 week 3 hw and make sure the tests pass
+
+
+
